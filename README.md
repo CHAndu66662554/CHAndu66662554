@@ -16,7 +16,6 @@
  ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝ 
 </pre>
 
-<img src="portrait.svg" width="420" alt="ASCII portrait of Somu">
 
 ### Somu Chandra Sekhara Reddy
 **AI/ML Engineer · LLMs · RAG · Fine-Tuning**
