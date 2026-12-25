@@ -6,7 +6,14 @@
 ███████╗██║   ██║██╔████╔██║██║   ██║
 ╚════██║██║   ██║██║╚██╔╝██║██║   ██║
 ███████║╚██████╔╝██║ ╚═╝ ██║╚██████╔╝
-╚══════╝ ╚═════╝ ╚═╝     ╚═╝ ╚═════╝
+╚══════╝ ╚═════╝ ╚═╝     ╚═╝ ╚═════╝ 
+
+ ██████╗██╗  ██╗ █████╗ ███╗   ██╗██████╗ ██╗   ██╗
+██╔════╝██║  ██║██╔══██╗████╗  ██║██╔══██╗██║   ██║
+██║     ███████║███████║██╔██╗ ██║██║  ██║██║   ██║
+██║     ██╔══██║██╔══██║██║╚██╗██║██║  ██║██║   ██║
+╚██████╗██║  ██║██║  ██║██║ ╚████║██████╔╝╚██████╔╝
+ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝ 
 </pre>
 
 <img src="portrait.svg" width="420" alt="ASCII portrait of Somu">
@@ -24,6 +31,15 @@ somu@iiitk:~$ whoami
   finalist  : Smart India Hackathon 2024 (Institute Level)
   seeking   : AI/ML internship + PPO
 ```
+
+## ⚙️ What I work on
+
+- **LLM applications:** RAG with hybrid search (embeddings + BM25 + Reciprocal Rank Fusion), semantic search, prompt engineering, LLM evaluation
+- **Fine-tuning:** QLoRA with Hugging Face Transformers, 4-bit quantization, dataset cleaning and instruction formatting
+- **Computer vision research:** CRNet-Lite for road extraction from satellite images, with 22% fewer parameters (38.05M to 29.68M) and comparable IoU
+- **Speech and backend:** real-time speech pipelines on Azure, FastAPI and REST APIs
+- **Experience:** Generative AI Intern, Infosys Springboard (Oct to Dec 2025)
+- **CS core:** data structures and algorithms, DBMS, software engineering, machine learning, deep learning
 
 ## 🚀 Projects
 
